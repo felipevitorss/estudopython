@@ -1,0 +1,8 @@
+n = input('Digite algo: ')
+print('O tipo primitivo do valor digitado é:',type(n))
+print('Alfa número?', n.isalnum())
+print('Número decimal?', n.isdecimal())
+print('É um digito?', n.isdigit())
+print('É um número?', n.isnumeric())
+print('Está em maiúscula?', n.isupper())
+print('Está em minúsculo?', n.islower())

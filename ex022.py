@@ -1,0 +1,7 @@
+nome = str(input('Digite o nome completo: ')).strip()
+print('O seu nome completo em maiúsculo fica:',nome.upper())
+print('O seu nome completo em minúsculo fica: ',nome.lower())
+dividido = nome.split()
+nome2 = "".join(dividido)
+print(f'O seu nome tem {len(nome2)} caracteres')
+print(f'O seu primeiro nome tem {len(dividido[0])} caracteres')
