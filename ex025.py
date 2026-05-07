@@ -1,2 +1,2 @@
-nome = str(input('Digite seu nome completo: ')).strip()
-print('Seu nome tem Silva? {}'.format('silva' in nome.upper()))
+nome = str(input('Digite seu nome completo: ')).strip() #recebe uma string e corta os espaços antes e depois da palavra digitada
+print('Seu nome tem Silva? {}'.format('silva' in nome.upper())) #mostra o resultado e confirma se no seu nome contem 'silva'

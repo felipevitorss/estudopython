@@ -1,10 +1,10 @@
-numero = int(input('Digite um número (entre 0 e 9999): '))
-u = numero // 1 % 10
-d = numero // 10 % 10
-c = numero // 100 % 10
-m = numero // 1000 % 10
-print(f'Analisando o número {numero}')
-print(f'Unidade: {u}')
-print(f'Dezena: {d}')
-print(f'Centena: {c}')
-print(f'Milhar: {m}')
+numero = int(input('Digite um número (entre 0 e 9999): ')) #recebe um valor inteiro
+u = numero // 1 % 10 #calcula a divisão inteira por 1 e o resto da divisão por 10 e mostra a unidade
+d = numero // 10 % 10 #calcula a divisão inteira por 1 e o resto da divisão por 10 e mostra a dezena
+c = numero // 100 % 10 #calcula a divisão inteira por 1 e o resto da divisão por 10 e mostra a centena
+m = numero // 1000 % 10 #calcula a divisão inteira por 1 e o resto da divisão por 10 e mostra o milhar
+print(f'Analisando o número {numero}') #mostra o resultado
+print(f'Unidade: {u}') #mostra o resultado
+print(f'Dezena: {d}') #mostra o resultado
+print(f'Centena: {c}') #mostra o resultado
+print(f'Milhar: {m}') #mostra o resultado
